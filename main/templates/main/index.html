@@ -1,0 +1,528 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Чистяков Артём — Junior Python Backend Developer. Python, Django, FastAPI, PostgreSQL.">
+
+    <title>Чистяков Артём — Python Backend Developer</title>
+
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navigation container">
+        <a href="#home" class="logo">RESUME<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#about">Обо мне</a>
+            <a href="#skills">Навыки</a>
+            <a href="#experience">Опыт</a>
+            <a href="#projects">Проекты</a>
+            <a href="#education">Образование</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Главный экран -->
+    <section class="hero container" id="home">
+
+        <div class="hero-content">
+            <div class="availability">
+                <span class="status-dot"></span>
+                Junior Python Backend Developer
+            </div>
+
+            <h1>
+                Чистяков<br>
+                <span>Артём Александрович</span>
+            </h1>
+
+            <p class="hero-description">
+                Python Backend Developer с опытом разработки
+                программного обеспечения, REST API и интеграции
+                программных решений с электронными устройствами.
+            </p>
+
+            <div class="hero-location">
+                <span>⌖</span>
+                Новосибирск · Готов к удалённой работе и переезду
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button button-primary">
+                    Мои проекты
+                </a>
+
+                <a href="#contacts" class="button button-outline">
+                    Связаться
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://github.com/Almedada"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+                <a href="mailto:Steam.chistyakov75@yandex.ru">
+                    Email ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="avatar">
+                <div class="hero-photo">
+                    <img src="/static/main/images/profile.png" alt="Моё фото">
+                </div>
+            </div>
+
+            <div class="hero-card-info">
+                <h3>Python Developer</h3>
+                <p>Backend Development</p>
+                <div class="card-line"></div>
+                <div class="card-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>FastAPI</span>
+                    <span>PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section" id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">01 / PROFILE</span>
+                <h2>Обо мне</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    Python-разработчик с коммерческим опытом разработки
+                    программного обеспечения для электронных устройств.
+                    Имею практический опыт создания backend-приложений
+                    на Django, Django REST Framework и FastAPI, работы
+                    с PostgreSQL, Docker, Linux и REST API.
+                </p>
+
+                <p>
+                    Участвовал в разработке программного обеспечения
+                    для взаимодействия с аппаратными устройствами,
+                    реализовывал обмен данными по Bluetooth Serial Port
+                    Profile (SPP), занимался тестированием и сопровождением
+                    встроенного программного обеспечения.
+                </p>
+
+                <p>
+                    Интересуюсь проектированием серверных приложений,
+                    разработкой API, архитектурой программных систем
+                    и созданием надёжных backend-решений.
+                    Стремлюсь развиваться в Python-разработке
+                    и принимать участие в создании реальных продуктов.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">02 / TECHNOLOGIES</span>
+                <h2>Технический стек</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-icon">01</span>
+                    <h3>Языки программирования</h3>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>JavaScript (Basic)</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">02</span>
+                    <h3>Backend</h3>
+                    <div class="tags">
+                        <span>Django</span>
+                        <span>DRF</span>
+                        <span>FastAPI</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">03</span>
+                    <h3>Базы данных</h3>
+                    <div class="tags">
+                        <span>PostgreSQL</span>
+                        <span>SQLite</span>
+                        <span>Room</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">04</span>
+                    <h3>Инструменты и DevOps</h3>
+                    <div class="tags">
+                        <span>Docker</span>
+                        <span>Postman</span>
+                        <span>Nginx</span>
+                        <span>Git</span>
+                        <span>Linux</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">05</span>
+                    <h3>Архитектура</h3>
+                    <div class="tags">
+                        <span>REST API</span>
+                        <span>ООП</span>
+                        <span>MVC</span>
+                        <span>Design Patterns</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">06</span>
+                    <h3>Дополнительные технологии</h3>
+                    <div class="tags">
+                        <span>Bluetooth SPP</span>
+                        <span>Serial Interfaces</span>
+                        <span>Embedded Software</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Опыт работы -->
+    <section class="section" id="experience">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">03 / EXPERIENCE</span>
+                <h2>Опыт работы</h2>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+                    <div class="timeline-date">
+                        2026 — настоящее время
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Инженер-программист</h3>
+                        <h4>ООО «НПП Лабораторика»</h4>
+
+                        <p>
+                            Разработка и сопровождение программного
+                            обеспечения для специализированных
+                            электронных устройств: вискозиметров
+                            и анализаторов молока.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Разработка и поддержка программного
+                                обеспечения для специализированных приборов.
+                            </li>
+                            <li>
+                                Настройка, тестирование и диагностика
+                                аппаратного обеспечения.
+                            </li>
+                            <li>
+                                Работа с микроконтроллерами.
+                            </li>
+                            <li>
+                                Монтаж, калибровка и настройка
+                                электронных компонентов и модулей.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-date">
+                        2024 — 2025
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Инженер-электроник</h3>
+                        <h4>ООО «Лазерная техника»</h4>
+
+                        <p>
+                            Разработка программного обеспечения
+                            для электронных устройств, настройка
+                            и диагностика оборудования.
+                        </p>
+
+                        <h5>Основные обязанности</h5>
+                        <ul>
+                            <li>
+                                Разработка и сопровождение ПО
+                                для электронных устройств.
+                            </li>
+                            <li>
+                                Настройка, тестирование и диагностика
+                                оборудования.
+                            </li>
+                            <li>
+                                Работа с микроконтроллерами
+                                и встроенным ПО.
+                            </li>
+                            <li>
+                                Монтаж и настройка электронных компонентов.
+                            </li>
+                        </ul>
+
+                        <h5>Достижения</h5>
+                        <ul>
+                            <li>
+                                Разработал терминал обмена данными
+                                по протоколу Bluetooth Serial Port Profile.
+                            </li>
+                            <li>
+                                Реализовал передачу и приём данных
+                                между устройствами.
+                            </li>
+                            <li>
+                                Участвовал в поиске и устранении
+                                неисправностей аппаратной и программной части.
+                            </li>
+                            <li>
+                                Получил практический опыт интеграции
+                                программного обеспечения с оборудованием.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">04 / PROJECTS</span>
+                <h2>Учебные проекты</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-category">BACKEND / API</span>
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <h3>Foodgram</h3>
+
+                    <p class="project-description">
+                        Backend-приложение для работы с рецептами
+                        и пользовательским контентом.
+                    </p>
+
+                    <h4>Реализовано</h4>
+                    <ul>
+                        <li>Разработка REST API.</li>
+                        <li>Аутентификация и авторизация пользователей.</li>
+                        <li>Проектирование структуры базы данных.</li>
+                        <li>Настройка Docker и Nginx.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>DRF</span>
+                        <span>PostgreSQL</span>
+                        <span>Docker</span>
+                        <span>Nginx</span>
+                    </div>
+
+                    <a class="project-link"
+                       href="https://github.com/Almedada/foodgram"
+                       target="_blank" rel="noopener noreferrer">
+                        Посмотреть на GitHub ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-category">ANDROID / SOFTWARE</span>
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <h3>ComTerminal</h3>
+
+                    <div class="project-gallery">
+                        <img
+                            src="/static/main/images/comterminal-1.png"
+                            alt="ComTerminal — скриншот приложения 1"
+                        >
+                        <img
+                            src="/static/main/images/comterminal-2.png"
+                            alt="ComTerminal — скриншот приложения 2"
+                        >
+                    </div>
+
+                    <p class="project-description">
+                        Android-приложение для работы с данными,
+                        локальным хранилищем и внешними сервисами.
+                    </p>
+
+                    <h4>Реализовано</h4>
+                    <ul>
+                        <li>Разработка Android-приложения.</li>
+                        <li>Работа с Room и REST API.</li>
+                        <li>Интеграция с Dropbox через API.</li>
+                        <li>Система тестирования на Python.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Android SDK</span>
+                        <span>Room</span>
+                        <span>REST API</span>
+                        <span>Python</span>
+                    </div>
+
+                    <a class="project-link"
+                       href="https://github.com/Almedada/ComTerminal"
+                       target="_blank" rel="noopener noreferrer">
+                        Посмотреть на GitHub ↗
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Образование -->
+    <section class="section" id="education">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">05 / EDUCATION</span>
+                <h2>Образование</h2>
+            </div>
+
+            <div class="education-list">
+
+                <article class="education-card">
+                    <span class="education-period">2026 — 2031</span>
+                    <div>
+                        <h3>ГУАП</h3>
+                        <p>
+                            Санкт-Петербургский государственный
+                            университет аэрокосмического приборостроения.
+                        </p>
+                        <p>
+                            Институт информационных технологий
+                            и программирования.
+                        </p>
+                        <span class="education-specialty">
+                            09.03.01 — Информатика и вычислительная техника
+                        </span>
+                    </div>
+                </article>
+
+                <article class="education-card">
+                    <span class="education-period">2021 — 2025</span>
+                    <div>
+                        <h3>Высший колледж информатики НГУ</h3>
+                        <p>
+                            Специальность: Информационные системы
+                            и программирование.
+                        </p>
+                        <p>
+                            Квалификация: программист.
+                        </p>
+                        <span class="education-specialty">
+                            Диплом с отличием
+                        </span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section-dark" id="contacts">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">06 / CONTACTS</span>
+                <h2>Контакты</h2>
+            </div>
+
+            <p class="contacts-description">
+                Открыт к предложениям о работе, интересным проектам
+                и профессиональному сотрудничеству.
+            </p>
+
+            <div class="contacts-grid">
+
+                <a href="mailto:Steam.chistyakov75@yandex.ru"
+                   class="contact-card">
+                    <span>Email</span>
+                    <strong>Steam.chistyakov75@yandex.ru</strong>
+                </a>
+
+                <a href="tel:+79963140311" class="contact-card">
+                    <span>Телефон</span>
+                    <strong>+7 (996) 314-03-11</strong>
+                </a>
+
+                <a href="https://github.com/Almedada"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-card">
+                    <span>GitHub</span>
+                    <strong>github.com/Almedada ↗</strong>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="#home" class="logo">ARTEM<span>.</span></a>
+
+        <p>© 2026 Чистяков Артём.</p>
+
+        <a href="#home">Наверх ↑</a>
+    </div>
+</footer>
+
+</body>
+</html>
